@@ -1,0 +1,94 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#F5F5F5">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="16dp">
+
+        <!-- Title -->
+        <TextView
+            android:id="@+id/tvBeforeAfterTitle"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Before / After"
+            android:textSize="20sp"
+            android:textStyle="bold"
+            android:textColor="#1565C0"
+            android:layout_marginBottom="16dp"/>
+
+        <!-- BEFORE Section -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="BEFORE"
+            android:textSize="13sp"
+            android:textStyle="bold"
+            android:textColor="#B71C1C"
+            android:layout_marginBottom="6dp"/>
+
+        <ImageView
+            android:id="@+id/imgBefore"
+            android:layout_width="match_parent"
+            android:layout_height="200dp"
+            android:scaleType="centerCrop"
+            android:background="#FFCDD2"
+            android:contentDescription="Before photo"
+            android:layout_marginBottom="20dp"/>
+
+        <!-- AFTER Section -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="AFTER"
+            android:textSize="13sp"
+            android:textStyle="bold"
+            android:textColor="#1B5E20"
+            android:layout_marginBottom="6dp"/>
+
+        <ImageView
+            android:id="@+id/imgAfter"
+            android:layout_width="match_parent"
+            android:layout_height="200dp"
+            android:scaleType="centerCrop"
+            android:background="#C8E6C9"
+            android:contentDescription="After photo"
+            android:layout_marginBottom="16dp"/>
+
+        <!-- Pick Photo Button -->
+        <Button
+            android:id="@+id/btnPickAfter"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="📷 Pick After Photo"
+            android:backgroundTint="#FFFFFF"
+            android:textColor="#1565C0"
+            android:layout_marginBottom="8dp"/>
+
+        <!-- Upload Button -->
+        <Button
+            android:id="@+id/btnUploadAfter"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Upload After Photo"
+            android:backgroundTint="#1565C0"
+            android:textColor="#FFFFFF"
+            android:layout_marginBottom="12dp"/>
+
+        <!-- Status -->
+        <TextView
+            android:id="@+id/tvUploadStatus"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text=""
+            android:textSize="14sp"
+            android:gravity="center"
+            android:visibility="gone"/>
+
+    </LinearLayout>
+</ScrollView>

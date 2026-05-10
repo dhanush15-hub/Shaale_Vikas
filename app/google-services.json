@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "912184274508",
+    "project_id": "shaalevikas-ebe42",
+    "storage_bucket": "shaalevikas-ebe42.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:912184274508:android:d1d032c0a49174d63b8ee9",
+        "android_client_info": {
+          "package_name": "com.shaalevikas.app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBiKdk9KGtzIdtx70D92e6Ds1dU50uv00s"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

@@ -1,0 +1,80 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:gravity="center"
+    android:background="#1565C0">
+
+    <!-- School Icon -->
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="🏫"
+        android:textSize="80sp"
+        android:layout_marginBottom="24dp"/>
+
+    <!-- Welcome Text -->
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Welcome to"
+        android:textSize="18sp"
+        android:textColor="#BBDEFB"
+        android:fontFamily="sans-serif-light"/>
+
+    <!-- App Name -->
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Shaale-Vikas"
+        android:textSize="36sp"
+        android:textStyle="bold"
+        android:textColor="#FFFFFF"
+        android:layout_marginTop="4dp"/>
+
+    <!-- Tagline -->
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Building Tomorrow's Schools Today"
+        android:textSize="13sp"
+        android:textColor="#90CAF9"
+        android:fontFamily="sans-serif-light"
+        android:layout_marginTop="8dp"/>
+
+    <!-- Divider line -->
+    <View
+        android:layout_width="60dp"
+        android:layout_height="2dp"
+        android:background="#42A5F5"
+        android:layout_marginTop="24dp"
+        android:layout_marginBottom="24dp"/>
+
+    <!-- Subtitle -->
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="School — Alumni Bridge"
+        android:textSize="12sp"
+        android:textColor="#64B5F6"
+        android:letterSpacing="0.15"/>
+
+    <!-- Loading dots at bottom -->
+    <ProgressBar
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:indeterminateTint="#FFFFFF"
+        android:layout_marginTop="60dp"/>
+
+    <!-- Version -->
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="v1.0  |  MindMatrix VTU Internship"
+        android:textSize="10sp"
+        android:textColor="#5C9BD6"
+        android:layout_marginTop="16dp"/>
+
+</LinearLayout>
